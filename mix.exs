@@ -64,17 +64,17 @@ defmodule Quant.Explorer.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:explorer, "~> 0.12"},
-      {:nx, "~> 0.10"},
-      {:decimal, "~> 3.1"},
-      {:telemetry, "~> 1.0"},
-      {:certifi, "~> 2.15"},
-      {:ex_doc, "~> 0.31", only: :dev, runtime: false},
-      {:git_hooks, "0.8.1", only: :dev, runtime: false},
+      {:explorer, "~> 0.13"},
+      {:nx, "~> 1.1"},
+      {:decimal, "~> 3.2"},
+      {:telemetry, "~> 1.4"},
+      {:certifi, "~> 2.19"},
+      {:ex_doc, "~> 0.40", only: :dev, runtime: false},
+      {:git_hooks, "~> 0.9", only: :dev, runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
-      {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
+      {:dialyxir, "~> 1.4.9", only: [:dev, :test], runtime: false},
       {:excoveralls, "~> 0.18", only: :test},
-      {:pythonx, "~> 0.2", only: :test}
+      {:pythonx, "~> 0.4", only: :test}
     ]
   end
 

@@ -6,7 +6,7 @@ config :pythonx, :uv_init,
   name = "quant-test"
   version = "0.0.0"
   requires-python = "==3.13.*"
-  dependencies = ["numpy==2.2.2", "pandas==2.3.3"]
+  dependencies = ["numpy==2.5.5", "pandas==3.1.2"]
   """
 
 # Test environment configuration
